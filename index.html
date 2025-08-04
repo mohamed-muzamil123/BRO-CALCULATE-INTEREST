@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Interest Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <h2>Simple Interest Calculator</h2>
+      <form action="" id="form1">
+        <label for="principleAmount">Principle Amount:</label>
+        <input
+          type="text"
+          id="principleAmount"
+          onkeyup="principleAmountKeyUp()"
+        />
+        <label for="principleAmountError" id="principleAmountError"></label>
+
+        <label for="interestRate">Interest Rate:</label>
+        <input
+          type="text"
+          id="interestRate"
+          onkeyup="interestRateKeyUp()"
+        />
+        <label for="interestRateError" id="interestRateError"></label>
+
+        <label for="numberOfYears">Number of Years:</label>
+        <input
+          type="text"
+          id="numberOfYears"
+          onkeyup="numberOfYearsKeyUp()"
+        />
+        <label for="numberOfYearsError" id="numberOfYearsError"></label>
+
+        <input type="submit" id="submit" value="Calculate Interest" />
+      </form>
+
+      <p id="resultOfCalculation"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+    
+  </body>
+</html>
